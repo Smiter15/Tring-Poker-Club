@@ -21,6 +21,9 @@ const isActive = (href: string) =>
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    {pathname === '/' && (
+      <meta name="vibemonitor-verification" content="0e568efd82edefd594c3fae63a12fdc05358ec2aaf987348db17de80c176b6e9" />
+    )}
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content={description} />
     <meta name="theme-color" content="#191c2d" />
