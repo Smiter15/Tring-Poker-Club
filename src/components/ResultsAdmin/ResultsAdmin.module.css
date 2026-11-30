@@ -182,7 +182,7 @@
 }
 .position small {
   display: block;
-  font: 500 0.65rem var(--font-body);
+  font: 500 0.75rem var(--font-body);
   color: var(--muted);
 }
 .tableScroll {
@@ -196,7 +196,7 @@
 }
 .admin th {
   color: var(--muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   text-transform: uppercase;
   letter-spacing: 0.06em;
 }
@@ -228,7 +228,7 @@
   text-transform: uppercase;
   letter-spacing: 0.09em;
   font-weight: 800;
-  font-size: 0.68rem;
+  font-size: 0.75rem;
   margin: 0 0 8px;
 }
 .error,
@@ -275,11 +275,11 @@
   margin: 7px 0;
 }
 .game small {
-  font-size: 0.72rem;
+  font-size: 0.75rem;
 }
 .badge {
   display: inline-block;
-  font: 700 0.65rem var(--font-body);
+  font: 700 0.75rem var(--font-body);
   margin-left: 10px;
   padding: 5px 8px;
   border-radius: 6px;

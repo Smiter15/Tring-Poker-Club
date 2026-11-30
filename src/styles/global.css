@@ -113,10 +113,13 @@ h4 {
 .page-kicker {
   margin: 0 0 10px;
   color: var(--green);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.13em;
   text-transform: uppercase;
+}
+.page-hero .page-kicker {
+  color: #72c79d;
 }
 
 .page-title,
@@ -175,6 +178,9 @@ h4 {
 }
 
 .text-link {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   color: var(--green);
   font-size: 0.84rem;
   font-weight: 800;
@@ -250,7 +256,7 @@ h4 {
 .stat-label {
   margin-top: 5px;
   color: var(--muted);
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.08em;
   text-transform: uppercase;

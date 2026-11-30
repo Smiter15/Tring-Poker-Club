@@ -9,7 +9,7 @@
   gap: 8px;
   margin-bottom: 32px;
   color: #8e93a6;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-weight: 700;
   text-decoration: none;
 }
@@ -25,7 +25,7 @@
 .heroKicker {
   margin: 0 0 9px;
   color: #72c79d;
-  font-size: 0.65rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.1em;
   text-transform: uppercase;
@@ -64,7 +64,7 @@
   display: block;
   margin-top: 6px;
   color: #8e93a6;
-  font-size: 0.57rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.07em;
   text-transform: uppercase;
@@ -90,7 +90,7 @@
 .sectionHeader p {
   margin: 0;
   color: var(--muted);
-  font-size: 0.74rem;
+  font-size: 0.75rem;
 }
 .panel {
   padding: clamp(15px, 3vw, 25px);
@@ -122,8 +122,8 @@
 }
 .winnerCard small {
   display: block;
-  color: #a7e3c3;
-  font-size: 0.58rem;
+  color: #d6f2e3;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -135,7 +135,7 @@
 }
 .winnerCard > span:last-child {
   margin-left: auto;
-  color: #a7e3c3;
+  color: #d6f2e3;
 }
 
 .profileHero {

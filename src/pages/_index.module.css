@@ -49,7 +49,7 @@
   border-radius: 99px;
   background: rgb(27 110 75 / 16%);
   color: #72c79d;
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -117,7 +117,7 @@
   position: absolute;
   top: 82px;
   left: 36px;
-  font: 700 0.74rem/1 var(--font-data);
+  font: 700 0.75rem/1 var(--font-data);
   letter-spacing: 0.14em;
 }
 .heroStats {
@@ -145,8 +145,8 @@
 .heroStats span {
   display: block;
   margin-top: 6px;
-  color: #a7e3c3;
-  font-size: 0.56rem;
+  color: #d6f2e3;
+  font-size: 0.75rem;
   font-weight: 750;
   line-height: 1.25;
   text-transform: uppercase;
@@ -171,8 +171,8 @@
 }
 .leaderIdentity span,
 .leaderIdentity small {
-  color: #a7e3c3;
-  font-size: 0.66rem;
+  color: #d6f2e3;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -195,8 +195,8 @@
 .leaderData span {
   display: block;
   margin-top: 6px;
-  color: #a7e3c3;
-  font-size: 0.6rem;
+  color: #d6f2e3;
+  font-size: 0.75rem;
   font-weight: 700;
   text-transform: uppercase;
 }
@@ -234,7 +234,7 @@
 }
 .points {
   color: var(--muted);
-  font: 400 0.7rem var(--font-data);
+  font: 400 0.75rem var(--font-data);
 }
 .points strong {
   color: var(--navy);
@@ -258,7 +258,7 @@
   display: flex;
   justify-content: space-between;
   color: var(--muted);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.05em;
   text-transform: uppercase;
@@ -278,7 +278,7 @@
 }
 .gameWinner small {
   color: var(--green);
-  font-size: 0.6rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -342,7 +342,7 @@
 }
 .joinDetails small {
   color: var(--muted);
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.08em;
   text-transform: uppercase;
@@ -408,14 +408,14 @@
   background: var(--green);
   color: white;
   content: counter(rules);
-  font: 500 0.72rem var(--font-data);
+  font: 500 0.75rem var(--font-data);
 }
 .rulesCard strong {
   font: 700 0.92rem var(--font-display);
 }
 .rulesCard span {
   color: #aeb2c0;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1.45;
 }
 

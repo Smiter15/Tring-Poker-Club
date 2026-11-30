@@ -1,0 +1,122 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+
+<Layout
+  title="Privacy policy"
+  description="How Tring Poker Club collects and uses personal information."
+>
+  <header class="page-hero">
+    <div class="content-shell">
+      <p class="page-kicker">Your information</p>
+      <h1 class="page-title">Privacy policy</h1>
+      <p class="page-intro">How information is used on this website.</p>
+    </div>
+  </header>
+
+  <article class="content-shell privacy-content">
+    <p><strong>Last updated:</strong> 30 November 2026</p>
+
+    <h2>Who is responsible for your information</h2>
+    <p>
+      This website is operated by <strong>[BUSINESS OR CLUB NAME]</strong>. For
+      privacy questions or requests, contact <strong>[CONTACT EMAIL]</strong>.
+    </p>
+
+    <h2>Information we collect</h2>
+    <ul>
+      <li>
+        <strong>Player profiles</strong>, including a player’s name, nickname,
+        profile image and optional biography. These details identify players in
+        games, results and league tables.
+      </li>
+      <li>
+        <strong>Poker results</strong>, including attendance, finishing place,
+        points, wins and knockout records. These are used to operate the league
+        and publish its history.
+      </li>
+      <li>
+        <strong>Results change history</strong>, including the name entered by
+        the person recording or correcting a result and the time and content of
+        each change. This is kept so mistakes can be reviewed and undone.
+      </li>
+      <li>
+        <strong>Administrative browser data</strong>, including a temporary
+        sign-in token, unsaved result drafts and retry information. This is
+        stored in the administrator’s browser so the protected forms work and
+        drafts can survive a refresh.
+      </li>
+      <li>
+        <strong>Technical request data</strong>, such as IP address, browser and
+        device information, requested pages and request times. Hosting and
+        database providers process this data to deliver and protect the site.
+      </li>
+    </ul>
+
+    <p>
+      The site has no public account registration, payment processing or
+      advertising analytics. Contact with the club takes place through the
+      email link on the site, and the contents of an email are handled by the
+      sender’s and recipient’s email providers.
+    </p>
+
+    <h2>Why we use this information</h2>
+    <p>
+      We use it to run the poker league, publish results and standings, maintain
+      accurate historical records, correct mistakes, secure administrative
+      tools and keep the website reliable.
+    </p>
+
+    <h2>Companies that receive information</h2>
+    <ul>
+      <li><strong>Supabase</strong> stores player, game and administration data.</li>
+      <li><strong>Netlify</strong> hosts and delivers the website.</li>
+      <li><strong>Google Fonts</strong> supplies the site’s typefaces.</li>
+      <li>
+        <strong>YouTube</strong> receives technical request data if a visitor
+        loads the embedded video. The privacy-enhanced youtube-nocookie.com
+        player is used.
+      </li>
+      <li>
+        <strong>VibeMonitor</strong> supplies the site-check badge image and may
+        receive technical request data when the image loads.
+      </li>
+    </ul>
+
+    <h2>How long we keep information</h2>
+    <p>
+      Player profiles, results and their change history are retained as the
+      club’s historical record until they are corrected or a valid deletion
+      request is accepted. Administrative sign-in tokens expire after 12 hours.
+      Unsaved drafts remain in the administrator’s browser until saved,
+      discarded or cleared from that browser. Hosting and infrastructure logs
+      are retained according to each provider’s operational retention period.
+    </p>
+
+    <h2>Your choices and requests</h2>
+    <p>
+      You can ask what information is held about you, request a correction or
+      ask for deletion by emailing <strong>[CONTACT EMAIL]</strong>. Some game
+      records may need to be corrected or anonymised rather than removed where
+      they form part of other players’ league history.
+    </p>
+  </article>
+</Layout>
+
+<style>
+  .privacy-content {
+    max-width: 800px;
+    padding-block: 48px 80px;
+  }
+  .privacy-content h2 {
+    margin: 36px 0 12px;
+  }
+  .privacy-content p,
+  .privacy-content li {
+    color: var(--ink);
+    line-height: 1.75;
+  }
+  .privacy-content li + li {
+    margin-top: 10px;
+  }
+</style>

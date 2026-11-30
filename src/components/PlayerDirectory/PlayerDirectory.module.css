@@ -53,7 +53,7 @@
 .summary {
   margin: 0 0 14px;
   color: var(--muted);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
   font-weight: 700;
 }
 
@@ -82,7 +82,7 @@
 .nickname {
   min-height: 18px;
   color: var(--muted);
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   font-style: italic;
 }
 
@@ -95,7 +95,7 @@
   border-radius: 99px;
   background: var(--gold-soft);
   color: #79500a;
-  font-size: 0.57rem;
+  font-size: 0.75rem;
   font-weight: 850;
   letter-spacing: 0.04em;
   text-transform: uppercase;
@@ -123,7 +123,7 @@
 .stats span {
   margin-top: 3px;
   color: var(--muted);
-  font-size: 0.5rem;
+  font-size: 0.75rem;
   font-weight: 750;
   letter-spacing: 0.05em;
   text-transform: uppercase;

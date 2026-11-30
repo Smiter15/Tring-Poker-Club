@@ -23,7 +23,7 @@
 .table th {
   background: #f5f1ea;
   color: var(--muted);
-  font-size: 0.64rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.06em;
   text-transform: uppercase;
@@ -105,7 +105,7 @@
 }
 .emojiContainer {
   margin-top: 0.25rem;
-  font-size: 0.72rem;
+  font-size: 0.75rem;
   line-height: 1;
 }
 .chevron {
@@ -139,12 +139,12 @@
   }
 
   .table th {
-    font-size: 0.58rem;
+    font-size: 0.75rem;
   }
 
   .table tbody tr {
     height: 48px;
-    font-size: 0.69rem;
+    font-size: 0.75rem;
   }
 
   .table [data-mobile-hidden='true'] {
@@ -209,7 +209,7 @@
 
   .emojiContainer {
     overflow: hidden;
-    font-size: 0.64rem;
+    font-size: 0.75rem;
     text-overflow: ellipsis;
     white-space: nowrap;
   }

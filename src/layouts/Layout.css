@@ -71,7 +71,7 @@
 .brand-copy small {
   margin-top: 4px;
   color: #72c79d;
-  font-size: 0.62rem;
+  font-size: 0.75rem;
   font-weight: 800;
   letter-spacing: 0.12em;
   text-transform: uppercase;
@@ -159,6 +159,9 @@
   gap: 12px 24px;
 }
 .footer-links a {
+  display: inline-flex;
+  min-height: 44px;
+  align-items: center;
   color: #d9dbe2;
   font-size: 0.8rem;
   font-weight: 700;
@@ -173,7 +176,7 @@
   margin-top: 38px;
   padding-top: 20px;
   border-top: 1px solid var(--navy-soft);
-  font-size: 0.7rem;
+  font-size: 0.75rem;
 }
 
 @media (max-width: 760px) {

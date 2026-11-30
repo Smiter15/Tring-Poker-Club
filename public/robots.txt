@@ -1,0 +1,6 @@
+User-agent: *
+Allow: /
+Disallow: /add/game
+Disallow: /add/player
+
+Sitemap: https://tringpokerclub.com/sitemap.xml
